@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Startup Animated Landing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Lottie -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body>
+    <!-- Background Video -->
+    <div class="video-bg">
+        <video autoplay muted loop playsinline>
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </div>
+
+    <!-- Dark Overlay (important for readability) -->
+    <div class="overlay"></div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+
+        <h1 class="hero-title">
+            Launch Your <span>Startup</span> Faster
+        </h1>
+
+        <p class="hero-subtitle">
+            High-converting animated landing pages for modern SaaS
+        </p>
+
+        <div class="stats">
+            <div><span class="count" data-target="120">0</span>+ Clients</div>
+            <div><span class="count" data-target="5">0</span>x Conversion</div>
+            <div><span class="count" data-target="99">0</span>% Satisfaction</div>
+        </div>
+
+        <button class="cta">Get Started</button>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features">
+        <div class="features-container">
+            <h2 class="section-title">Powerful Features</h2>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_qp1q7mct.json"
+                            background="transparent" speed="1" loop autoplay>
+                        </lottie-player>
+                    </div>
+
+                    <h3>Animated UI</h3>
+                    <p>Showcase your product visually</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon icon-text">📜</div>
+                    <h3>Scrollytelling</h3>
+                    <p>Engage users with depth & motion</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon icon-text">⚡</div>
+                    <h3>Fast Loading</h3>
+                    <p>Optimized animations & performance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing">
+        <h2>Simple Pricing</h2>
+
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Starter</h3>
+                <p class="price">$49</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="price-card featured">
+                <h3>Pro</h3>
+                <p class="price">$99</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="price-card">
+                <h3>Enterprise</h3>
+                <p class="price">$199</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
